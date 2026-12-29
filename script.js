@@ -14,6 +14,21 @@ if (!calm) addEventListener('scroll', () => {
   else hero.style.backgroundPosition = `center calc(50% + ${scrollY / 2}px)`;
 }, { passive: true });
 
+// Sections float in as you scroll to them
+if (!calm && 'IntersectionObserver' in window) {
+  const seen = new IntersectionObserver(entries => {
+    entries.filter(e => e.isIntersecting).forEach((e, i) => {
+      e.target.style.setProperty('--wait', `${i * 0.12}s`);
+      e.target.classList.add('in');
+      seen.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -6% 0px' });
+  document.querySelectorAll('.tagline,.columns>*,.roles,.youtube,.mod,.help>*,.legacy,.policy').forEach(el => {
+    el.classList.add('float');
+    seen.observe(el);
+  });
+}
+
 // Homepage slideshow
 if (slides) {
   const SECONDS = 6;
