@@ -14,54 +14,70 @@
 <body>
 <a class="skip" href="#content">Skip to main content</a>
 <header class="site-header">
-  <a class="brand" href="index.html"><b>EJ</b>Mods</a>
+  <a class="brand" href="./"><b>EJ</b>Mods</a>
   <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button>
   <nav id="nav">
-    <a href="index.html" aria-current="page">Home</a>
-    <a href="downloads.html">Downloads</a>
-    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="./" aria-current="page">Home</a>
+    <a href="projects">Projects</a>
+    <a href="privacy-policy">Privacy Policy</a>
   </nav>
-  <button class="icon-btn search-btn" aria-label="Search this site" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M10 3a7 7 0 1 0 4.2 12.6l5.1 5.1 1.4-1.4-5.1-5.1A7 7 0 0 0 10 3zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg></button>
 </header>
-<div class="search" hidden>
-  <input id="q" type="search" placeholder="Search this site" aria-label="Search this site">
-  <ul id="results" aria-live="polite"></ul>
-</div>
-
 <main>
 <section class="hero">
+  <div class="slides">
+    <img class="on" src="images/hero.jpg" alt="ADL Enviro 400MMC Repower EV parked on a cobbled street" style="object-position:60% 50%">
+    <img data-src="images/slide-swift-connect-day.jpg" alt="Swift Connect single decker on route 101 to Portford Park and Ride" style="object-position:42% 50%">
+    <img data-src="images/slide-cab-view.jpg" alt="View into the driver's cab through the door" style="object-position:68% 50%">
+    <img data-src="images/slide-swift-connect-night.jpg" alt="Swift Connect single decker at a bus stop at dusk" style="object-position:52% 50%">
+    <img data-src="images/slide-dashboard.jpg" alt="Driver's view of the dashboard and ticket machine" style="object-position:50% 50%">
+    <img data-src="images/slide-enviro-200-rear.jpg" alt="Rear of a white Enviro 200 waiting at roadworks" style="object-position:72% 50%">
+    <img data-src="images/slide-depot-lineup.jpg" alt="Row of white single deckers outside a depot" style="object-position:68% 50%">
+  </div>
+  <div class="slide-controls" hidden>
+    <button class="prev" aria-label="Previous picture"><svg viewBox="0 0 24 24"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4-4.6-4.6z"/></svg></button>
+    <div class="dots"></div>
+    <button class="next" aria-label="Next picture"><svg viewBox="0 0 24 24"><path d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg></button>
+    <button class="pause" aria-label="Pause slideshow"><svg viewBox="0 0 24 24"><path class="i-pause" d="M7 5h3v14H7zm7 0h3v14h-3z"/><path class="i-play" d="M8 5v14l11-7z"/></svg></button>
+  </div>
   <h1>Welcome to<br> EJMods!</h1>
   <a class="down" href="#content" aria-label="Scroll down"><svg viewBox="0 0 24 24"><path d="M7.4 8.6 12 13.2l4.6-4.6L18 10l-6 6-6-6z"/></svg></a>
 </section>
 <h2 class="tagline" id="content">Home of EJ's OMSI Mods</h2>
 
 <section class="wrap columns">
-  <div>
-    <p class="big">Click here to join the Server and get access to Development Previews!</p>
-    <div class="discord" data-server="1432127005716906048">
-    <div class="discord-top">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-6l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm4 6a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm4 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm4 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
-      <div>
-        <h3>EJVibes OMSI Mods</h3>
-        <p class="discord-count">Discord server</p>
-      </div>
+  <div class="discord card" data-server="1432127005716906048">
+    <div class="card-top">
+      <span class="discord-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-6l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm4 6a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm4 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm4 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg></span>
+      <h3>EJVibes OMSI Mods</h3>
     </div>
+    <dl class="discord-stats" hidden>
+      <div hidden><dt>Members</dt><dd class="total"></dd></div>
+      <div><dt>Online now</dt><dd class="online"></dd></div>
+    </dl>
+    <p class="discord-text">Click here to join the Server and get access to Development Previews!</p>
     <ul class="discord-members"></ul>
     <a class="discord-join" href="https://discord.com/widget?id=1432127005716906048&amp;theme=dark">Join the Discord</a>
   </div>
-  </div>
-  <div>
-    <p class="big">Donate Here!</p>
-    <iframe id="kofiframe" src="https://ko-fi.com/ejmods/?hidefeed=true&amp;widget=true&amp;embed=true&amp;preview=true" title="Donate to EJMods on Ko-fi" height="712" loading="lazy" style="padding:4px;background:#f9f9f9"></iframe>
+  <div class="card kofi">
+    <div class="card-top"><h3>Donate Here!</h3></div>
+    <iframe id="kofiframe" src="https://ko-fi.com/ejmods/?hidefeed=true&amp;widget=true&amp;embed=true&amp;preview=true" title="Donate to EJMods on Ko-fi" height="712" loading="lazy"></iframe>
   </div>
 </section>
 
-<section class="wrap youtube">
-  <p class="big">Click here to find my YouTube Channel <span style="white-space:nowrap">--------&gt;</span></p>
-  <a href="https://www.youtube.com/@EJ_Vibes"><img src="images/youtube.png" alt="YouTube" width="32" height="32"></a>
+<section class="wrap roles" data-src="https://raw.githubusercontent.com/EJVibes/EJMods/discord-data/roles.json" hidden>
+  <h2>Discord Roles</h2>
+  <ul></ul>
+</section>
+
+<section class="wrap">
+  <a class="youtube" href="https://www.youtube.com/@EJ_Vibes">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#f00"/><path d="M19 15v18l15-9z" fill="#fff"/></svg>
+    <span class="yt-text"><strong>Find my YouTube Channel</strong>@EJ_Vibes</span>
+    <span class="yt-button">Watch on YouTube</span>
+  </a>
 </section>
 </main>
 
-<footer><div class="wrap">Copyright EJVibes 2026</div></footer>
+<footer><div class="wrap">Copyright &copy; EJVibes 2027</div></footer>
 </body>
 </html>
