@@ -47,3 +47,34 @@ input.addEventListener('input', async () => {
   }));
   if (q && !results.children.length) results.textContent = 'No results found';
 });
+
+// Live Discord card (if Discord can't be reached, the plain card and link still work)
+const card = $('.discord');
+if (card) fetch(`https://discord.com/api/v10/guilds/${card.dataset.server}/widget.json`)
+  .then(r => r.ok ? r.json() : Promise.reject(r.status))
+  .then(server => {
+    const shown = server.members.slice(0, 8), more = server.presence_count - shown.length;
+    card.querySelector('h3').textContent = server.name;
+    card.querySelector('.discord-count').textContent = `${server.presence_count} online now`;
+    if (server.instant_invite) card.querySelector('.discord-join').href = server.instant_invite;
+    const list = card.querySelector('.discord-members');
+    for (const m of shown) {
+      const li = document.createElement('li'), avatar = document.createElement('span'),
+        img = new Image(34, 34), name = document.createElement('span');
+      avatar.className = `avatar ${m.status}`;
+      img.alt = '';
+      img.src = m.avatar_url;
+      name.className = 'name';
+      name.textContent = m.username;
+      avatar.append(img);
+      li.append(avatar, name);
+      list.append(li);
+    }
+    if (more > 0) {
+      const li = document.createElement('li');
+      li.className = 'more';
+      li.textContent = `+ ${more} more online`;
+      list.append(li);
+    }
+  })
+  .catch(() => {});
