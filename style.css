@@ -124,7 +124,7 @@ body{margin:0;background:#eef2f6;color:var(--text);font:400 16px/1.6 Montserrat,
 .legacy .button{padding:9px 18px;background:#566573;font-size:15px}
 .legacy .button:hover{background:#3d4a56}
 
-/* Privacy policy */
+/* Usage rights */
 .policy{margin-top:40px;padding:clamp(20px,4vw,56px);overflow-wrap:anywhere}
 .policy a{color:#00639b}
 .policy h2{margin:32px 0 10px;font-size:22px}
@@ -133,6 +133,7 @@ body{margin:0;background:#eef2f6;color:var(--text);font:400 16px/1.6 Montserrat,
 .policy p{margin:0 0 10px}
 .policy ul{margin:6px 0 12px;padding-left:22px}
 .policy li{margin-bottom:6px}
+.policy blockquote{margin:0 0 16px;padding:14px 20px;border-left:4px solid var(--blue);background:#eef2f6;font-style:italic}
 
 footer{padding:28px 0;background:var(--navy);color:#d5dee6;font-size:14px;text-align:center}
 footer .wrap{margin-bottom:0}
