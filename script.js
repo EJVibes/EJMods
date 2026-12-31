@@ -23,11 +23,20 @@ if (!calm && 'IntersectionObserver' in window) {
       seen.unobserve(e.target);
     });
   }, { rootMargin: '0px 0px -6% 0px' });
-  document.querySelectorAll('.tagline,.columns>*,.roles,.youtube,.mod,.help>*,.legacy,.policy').forEach(el => {
+  document.querySelectorAll('.tagline,.columns>*,.roles,.youtube,.mod,.help>*,.legacy,.policy,.faq').forEach(el => {
+    if (location.hash && el.matches('.faq')) return; // direct link to an answer: no movement
     el.classList.add('float');
     seen.observe(el);
   });
 }
+
+// FAQ links such as /faq#dashboard open that answer
+function openAnswer() {
+  const answer = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  if (answer && answer.tagName === 'DETAILS') { answer.open = true; answer.scrollIntoView(); }
+}
+addEventListener('hashchange', openAnswer);
+openAnswer();
 
 // Homepage slideshow
 if (slides) {

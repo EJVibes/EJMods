@@ -139,6 +139,29 @@ body{margin:0;background:#eef2f6;color:var(--text);font:400 16px/1.6 Montserrat,
 .policy li{margin-bottom:6px}
 .policy blockquote{margin:0 0 16px;padding:14px 20px;border-left:4px solid var(--blue);background:#eef2f6;font-style:italic}
 
+/* FAQ */
+.faq{max-width:1000px}
+.faq h2{margin:0 0 16px;font-size:26px}
+.faq details{margin-bottom:12px;box-shadow:0 3px 12px #0b1c2b1a}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 24px;font-size:18px;font-weight:600;line-height:1.4;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:10px;height:10px;margin-right:4px;border:solid var(--blue);border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+.faq [open] summary::after{transform:translateY(3px) rotate(225deg)}
+.faq summary:hover{background:#f5f8fa}
+.faq summary:focus-visible{outline-offset:-3px}
+.faq details>div{padding:0 24px 20px;overflow-wrap:anywhere}
+.faq [open]>div{animation:fade .4s ease-out}
+.faq p{margin:0 0 10px}
+.faq ul,.faq ol{margin:0 0 12px;padding-left:24px}
+.faq li{margin-bottom:6px}
+.faq a{color:#00639b}
+.faq code,.faq pre{border-radius:6px;background:#eef2f6;font:15px/1.5 Consolas,monospace}
+.faq code{padding:2px 6px}
+.faq pre{margin:0;padding:12px 16px;overflow-x:auto}
+.faq table{width:100%;max-width:520px;border-collapse:collapse}
+.faq th,.faq td{padding:8px 12px 8px 0;border-bottom:1px solid #dde4ea;text-align:left}
+.faq tbody th{font-weight:600}
+
 footer{padding:28px 0;background:var(--navy);color:#d5dee6;font-size:14px;text-align:center}
 footer .wrap{margin-bottom:0}
 

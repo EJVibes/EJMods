@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<script>if (location.protocol === 'http:' && /(^|\.)ejmods\.uk$/.test(location.hostname)) location.replace('https:' + location.href.slice(5));</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EJMods - FAQ</title>
+<meta name="description" content="Help with installing and using EJMods, including the Enviro200 MMC Overhaul Pack">
+<meta property="og:title" content="EJMods - FAQ">
+<meta property="og:description" content="Help with installing and using EJMods, including the Enviro200 MMC Overhaul Pack">
+<meta property="og:image" content="https://www.ejmods.uk/images/hero.jpg">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to main content</a>
+<header class="site-header">
+  <a class="brand" href="./"><b>EJ</b>Mods</a>
+  <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button>
+  <nav id="nav">
+    <a href="./">Home</a>
+    <a href="projects">Projects</a>
+    <a href="faq" aria-current="page">FAQ</a>
+    <a href="usage-rights">Usage Rights</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <h1 aria-label="FAQ"><span aria-hidden="true"><span class="word"><span style="--i:0">F</span><span style="--i:1">A</span><span style="--i:2">Q</span></span></span></h1>
+  <a class="down" href="#content" aria-label="Scroll down"><svg viewBox="0 0 24 24"><path d="M7.4 8.6 12 13.2l4.6-4.6L18 10l-6 6-6-6z"/></svg></a>
+</section>
+<h2 class="tagline" id="content">Frequently Asked Questions</h2>
+
+<section class="wrap faq">
+  <h2>Getting Started</h2>
+<details class="card" id="download">
+<summary>Why can't I download the Enviro200 MMC Overhaul Pack?</summary>
+<div>
+<p>The pack is hosted on Fellowsfilm, and you need to be logged in there to download files. Create an account or log in, then go back to the <a href="https://fellowsfilm.com/downloads/ejs-adl-enviro200-mmc-overhaul-pack.5573/">download page</a>.</p>
+</div>
+</details>
+<details class="card" id="requirements">
+<summary>What do I need to install first?</summary>
+<div>
+<p>The Overhaul Pack needs all of these:</p>
+<ul>
+  <li><a href="https://fellowsfilm.com/downloads/adl-enviro-200-mmc.1989/">ADL Enviro 200 MMC</a> (V3D's original bus)</li>
+  <li><a href="https://fellowsfilm.com/downloads/alexander-dennis-e200mmc-enhancement-pack.3978/">Alexander Dennis E200MMC Enhancement Pack</a></li>
+  <li><a href="https://fellowsfilm.com/downloads/10-8m-e200mmc-ep.4775/">10.8m E200MMC EP</a></li>
+  <li><a href="https://www.studiopolygon.co.uk/400mmc">400MMC Add-on from Studio Polygon</a></li>
+</ul>
+<p>If something is missing or not working, check these first.</p>
+</div>
+</details>
+<details class="card" id="install">
+<summary>How do I install it?</summary>
+<div>
+<ol>
+  <li>Open the zip, then open the folder called "OMSI 2".</li>
+  <li>Copy the "Vehicles" folder.</li>
+  <li>Open your OMSI 2 folder. It's usually <code>C:\Program Files (x86)\Steam\steamapps\common\OMSI 2</code>.</li>
+  <li>Paste the "Vehicles" folder there.</li>
+</ol>
+<p>Please read the README file too, as it covers everything you can change on the bus.</p>
+</div>
+</details>
+<details class="card" id="find">
+<summary>Where do I find the buses in-game?</summary>
+<div>
+<p>Look under <strong>[EJ] Alexander Dennis</strong>. These are the versions included:</p>
+<table>
+  <thead><tr><th>Length</th><th>Allison</th><th>Voith</th></tr></thead>
+  <tbody>
+    <tr><th>8.9m</th><td>Yes</td><td>Yes</td></tr>
+    <tr><th>9.7m</th><td>Yes</td><td>Yes</td></tr>
+    <tr><th>10.8m</th><td>Yes</td><td>Yes</td></tr>
+    <tr><th>11.5m</th><td>Yes</td><td>Yes</td></tr>
+    <tr><th>11.5m Dual Door</th><td>Yes</td><td>Yes</td></tr>
+    <tr><th>11.8m</th><td>No</td><td>Yes</td></tr>
+  </tbody>
+</table>
+</div>
+</details>
+</section>
+
+<section class="wrap faq">
+  <h2>Dashboard, Steering Wheel and Setvars</h2>
+<details class="card" id="dashboard">
+<summary>Why can't I see the new dashboard or steering wheel?</summary>
+<div>
+<p>They aren't on by default. You turn them on with setvars, and there are two things to know:</p>
+<ul>
+  <li>The AD24 digital dashboard is <strong>only available on the Voith versions</strong>. It won't work on the Allison ones.</li>
+  <li>The AD24 steering wheel is a <strong>separate setvar</strong>, so turning on one doesn't turn on the other.</li>
+</ul>
+<p>The setvar names are in the README. See <a href="#setvars">how to change a setvar</a> below.</p>
+</div>
+</details>
+<details class="card" id="setvars">
+<summary>What is a setvar, and how do I change one?</summary>
+<div>
+<p>A setvar is a setting saved with a repaint. It switches features on or off for that bus, such as the dashboard, steering wheel, ticket machine or gearbox mode.</p>
+<ol>
+  <li>Find the <code>.cti</code> file of the repaint you want to use. It's in the bus's repaints folder.</li>
+  <li>Make a backup copy, then open the file in Notepad.</li>
+  <li>Find the setvar you want in the README, then add it to the repaint, or change its value if it's already there.</li>
+  <li>Save the file, then spawn the bus again with that repaint.</li>
+</ol>
+<p>A setvar is written on three lines, like this:</p>
+<pre>[setvar]
+Name_From_The_README
+1</pre>
+</div>
+</details>
+<details class="card" id="openomsi">
+<summary>Why are setvars missing in openOMSI's setvar editor?</summary>
+<div>
+<p>I don't support openOMSI's setvar editor, and it doesn't show every setvar for every bus. The best way is to edit the <a href="#setvars">repaint's .cti file</a> instead.</p>
+</div>
+</details>
+</section>
+
+<section class="wrap faq">
+  <h2>Repaints and Displays</h2>
+<details class="card" id="repaints">
+<summary>Why are my old repaints plain white or not working properly?</summary>
+<div>
+<p>Some setvars have changed since the older packs, so some existing repaints may not work properly. Compare the setvars in the repaint's <code>.cti</code> file with the list in the README. If you're still stuck, ask in <a href="https://discord.gg/ejmods">my Discord server</a>.</p>
+</div>
+</details>
+<details class="card" id="hof">
+<summary>Which HOF files work with the destination displays?</summary>
+<div>
+<p>The updated Krueger displays support MS, SP and BP HOF files.</p>
+</div>
+</details>
+<details class="card" id="announcements">
+<summary>How do I set up the next stop announcements?</summary>
+<div>
+<p>The full instructions are in the README file that comes with the download.</p>
+</div>
+</details>
+</section>
+
+<section class="wrap faq">
+  <h2>Help and Support</h2>
+<details class="card" id="updates">
+<summary>Which mods still get updates and support?</summary>
+<div>
+<p>Everything at the top of the <a href="projects">Projects</a> page. Older mods are listed there under "No Longer Supported".</p>
+</div>
+</details>
+<details class="card" id="use-assets">
+<summary>Can I use parts of your mods in my own mod?</summary>
+<div>
+<p>Only if you ask me first. The <a href="usage-rights">Usage Rights</a> page explains what's covered, how to ask and how to credit me.</p>
+</div>
+</details>
+<details class="card" id="help">
+<summary>My question isn't here. Where can I get help?</summary>
+<div>
+<p>Check the README file first, then join <a href="https://discord.gg/ejmods">my Discord server</a>. Say which bus and repaint you're using, and include a screenshot if you can.</p>
+</div>
+</details>
+</section>
+</main>
+
+<footer><div class="wrap">Copyright &copy; EJVibes 2027</div></footer>
+</body>
+</html>
